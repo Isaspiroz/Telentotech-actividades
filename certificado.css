@@ -1,12 +1,12 @@
 :root {
-    --bg-blue: #1ad723;
-    --bg-yellow: #ff00bf;
-    --text-dark: #79d2eb;
-    --text-grey: #1707c4;
+    --bg-blue: #491ad771;
+    --bg-yellow: #b0113c;
+    --text-dark: #010d10;
+    --text-grey: #04021a;
 }
 
 body {
-    background-color: #e30edc;
+    background-color: #b80ee3d1;
     font-family: 'Montserrat', sans-serif;
     display: flex;
     justify-content: center;
@@ -20,8 +20,8 @@ body {
     position: relative;
     width: 900px;
     height: 640px;
-    background-color: rgb(53, 231, 13);
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15); 
+    background-color: rgb(15, 8, 104);
+    box-shadow: 0 20px 50px rgba(231, 15, 15, 0.15); 
     overflow: hidden;
     color: var(--text-dark);
     border: 1px solid #ddd;
