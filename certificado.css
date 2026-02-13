@@ -1,8 +1,8 @@
 :root {
-    --bg-blue: #491ad771;
-    --bg-yellow: #b0113c;
-    --text-dark: #010d10;
-    --text-grey: #04021a;
+    --bg-blue: #1dcb1b71;
+    --bg-yellow: #b0118e87;
+    --text-dark: #091f24b5;
+    --text-grey: #86849a;
 }
 
 body {
@@ -11,9 +11,9 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
+    min-height: 150vh;
     margin: 0;
-    perspective: 1000px; 
+    perspective: 1500px; 
 }
 
 .certificate-container {
@@ -41,7 +41,7 @@ body {
     left: -50px;
     width: 250px;
     height: 250px;
-    background-color: var(--bg-blue);
+    background-color: var(--bg-grenn);
     border-radius: 0 0 50% 0;
     z-index: 1;
 }
